@@ -20,7 +20,7 @@ class APIBase(ABC):
             data = resp.json()
 
             if not data:
-                raise LookupError('No to-do data')
+                raise LookupError('No data')
         except requests.exceptions.RequestException as e:
             self.__message = f'A Network/HTTP error occurred {e}'
             return None
