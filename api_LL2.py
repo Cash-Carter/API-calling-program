@@ -1,6 +1,6 @@
 from abc_api_base import APIBase
 
-DEV_MODE = True
+DEV_MODE = False
 
 # documentation at https://ll.thespacedevs.com/docs/#/launches/launches_upcoming_list
 BASE_URL_DEV = "https://lldev.thespacedevs.com/2.3.0/launches/upcoming/" # no rate limit
